@@ -1,0 +1,153 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyNjjubxq5E2xQn/sQGa5sq+",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/251020908053-design/homework/blob/main/1/12\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 6,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "UmXfuIG65Fsm",
+        "outputId": "30869f29-cf33-40e8-84ae-e48c7ede895c"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Nhập a: 1\n",
+            "Nhập b: 1\n",
+            "Nhập c: 1\n",
+            "Phương trình vô nghiệm\n"
+          ]
+        }
+      ],
+      "source": [
+        "a = float(input(\"Nhập a: \"))\n",
+        "b = float(input(\"Nhập b: \"))\n",
+        "c = float(input(\"Nhập c: \"))\n",
+        "\n",
+        "if a == 0:\n",
+        "    if b == 0:\n",
+        "        if c == 0:\n",
+        "            print(\"Phương trình có vô số nghiệm\")\n",
+        "        else:\n",
+        "            print(\"Phương trình vô nghiệm\")\n",
+        "    else:\n",
+        "        x = -c / b\n",
+        "        print(\"Phương trình bậc nhất, nghiệm x =\", x)\n",
+        "else:\n",
+        "\n",
+        "    delta = b**2 - 4*a*c\n",
+        "    if delta < 0:\n",
+        "        print(\"Phương trình vô nghiệm\")\n",
+        "    elif delta == 0:\n",
+        "        x = -b / (2*a)\n",
+        "        print(\"Phương trình có nghiệm kép x1 = x2 =\", x)\n",
+        "    else:\n",
+        "        x1 = (-b + math.sqrt(delta)) / (2*a)\n",
+        "        x2 = (-b - math.sqrt(delta)) / (2*a)\n",
+        "        print(\"Phương trình có 2 nghiệm phân biệt:\")\n",
+        "        print(\"x1 =\", x1)\n",
+        "        print(\"x2 =\", x2)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "num_str = input(\"nhập 1 số nguyên dương: \")\n",
+        "\n",
+        "try:\n",
+        "    num = int(num_str)\n",
+        "    if num < 0:\n",
+        "        print(\"hãy nhập số nguyên dương\")\n",
+        "    else:\n",
+        "        total_sum = sum(range(num + 1))\n",
+        "        print(f\"tổng các số từ 0 đến {num} là: {total_sum}\")\n",
+        "except ValueError:\n",
+        "    print(\"lỗi rồi hãy nhập số nguyên dương\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "JinBS9485h_v",
+        "outputId": "31346183-580d-4a6c-dad0-80f6a6823967"
+      },
+      "execution_count": 12,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "nhập 1 số nguyên dương: 6\n",
+            "tổng các số từ 0 đến 6 là: 21\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "so_str = input(\"Nhập một số nguyên dương: \")\n",
+        "\n",
+        "try:\n",
+        "    so = int(so_str)\n",
+        "    if so <= 0:\n",
+        "        print(\"Vui lòng nhập một số nguyên dương.\")\n",
+        "    else:\n",
+        "        tong_so_chan = 0\n",
+        "        for i in range(so):\n",
+        "            if i % 2 == 0:\n",
+        "                tong_so_chan += i\n",
+        "        print(f\"Tổng các số chẵn nhỏ hơn {so} là: {tong_so_chan}\")\n",
+        "except ValueError:\n",
+        "    print(\"Lỗi đầu vào. Vui lòng nhập một số nguyên.\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "EtCu7ODN8GC4",
+        "outputId": "27588653-41c9-461d-d4c6-8dc9945a6c68"
+      },
+      "execution_count": 13,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Nhập một số nguyên dương: 8\n",
+            "Tổng các số chẵn nhỏ hơn 8 là: 12\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
